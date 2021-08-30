@@ -1,4 +1,7 @@
-CSEE5590-WebMobile Course – ICP1
+### CSEE5590-WebMobile Course – ICP1
+
+***
+
 1. Show that you have WebStorm installed on your machine
 
 ![](https://github.com/pruthvikasani/ICP1Demo/blob/branch1/Documentation/Welcome1.png)
